@@ -2,9 +2,21 @@ pipeline {
     agent any
 
     stages {
-        stage('Test Connection') {
+        stage('Checkout') {
             steps {
-                echo 'Jenkins is connected to GitHub successfully!'
+                echo 'Code checked out'
+            }
+        }
+
+        stage('Install Dependencies') {
+            steps {
+                sh 'pip install -r requirements.txt'
+            }
+        }
+
+        stage('Verify App File') {
+            steps {
+                sh 'ls -la'
             }
         }
     }
