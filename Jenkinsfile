@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        ECR_REPO = "<YOUR_AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/hello-app"
+        ECR_REPO = "776060340745.dkr.ecr.us-east-1.amazonaws.com/hello-app"
         IMAGE_TAG = "${env.BUILD_ID}"
         AWS_REGION = "us-east-1"
     }
